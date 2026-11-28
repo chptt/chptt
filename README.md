@@ -1,4 +1,4 @@
-![Chandana P T — Tech Enthusiast, Cybersecurity, and Blockchain](assets/profile-banner.png)
+![Chandana P T — Tech Enthusiast, Cybersecurity, and Blockchain](profile-banner.png)
 
 I'm a computer science student interested in how systems stay secure and how blockchains handle trust. My projects span threat detection, digital forensics, and multi-chain wallets.
 
@@ -12,3 +12,4 @@ I'm a computer science student interested in how systems stay secure and how blo
 
 - [TRACEFORGE](https://github.com/chptt/TRACEFORGE) — Threat detection and incident investigation, starting with rule-based triage of synthetic authentication logs.
 - [ZKReserve](https://github.com/chptt/ZKReserve) — Experimental zero-knowledge proof-of-solvency circuit.
+
